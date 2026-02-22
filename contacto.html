@@ -18,7 +18,8 @@ body{
   text-align:center;
 }
 
-/* HEADER */
+/* ================= HEADER ================= */
+
 header{
   position:fixed;
   top:0;
@@ -30,21 +31,26 @@ header{
 
 .header-inner{
   width:100%;
-  padding:14px 40px;
+  padding:14px 40px; /* Altura definitiva */
   display:flex;
-  justify-content:flex-start;
+  justify-content:space-between;
   align-items:center;
   box-sizing:border-box;
   font-size:12px;
   letter-spacing:0.12em;
 }
 
-.header-inner a{
+.nav{
+  display:flex;
+  gap:40px;
+}
+
+.nav a{
   text-decoration:none;
   color:inherit;
 }
 
-.header-inner a:hover{
+.nav a:hover{
   opacity:.6;
 }
 
