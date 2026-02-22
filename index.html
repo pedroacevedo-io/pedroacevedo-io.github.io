@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
 
 <title>Pedro Acevedo | Discos y música original para cine y escena</title>
 <meta name="description" content="Pedro Acevedo. Discos y música original para cine y escena.">
@@ -79,6 +80,8 @@ h1{
   font-size:38px;
   font-weight:400;
   margin-bottom:10px;
+  letter-spacing:0.02em;
+  
 }
 
 .subtitle{
@@ -94,11 +97,11 @@ h1{
   object-fit:cover;
   border-radius:8px;
   display:block;
-  transition:opacity .4s ease;
+  transition:transform .4s ease, opacity .4s ease;
 }
 
 .bridge:hover{
-  opacity:.9;
+  transform:scale(1.01);
 }
 
 /* Caption */
