@@ -37,12 +37,11 @@ header{
 }
 
 .header-inner{
-  max-width:1200px;
-  margin:0 auto;
+  width:100%;                /* ← ocupa todo el ancho real */
   height:60px;
-  padding:0 40px;
+  padding:0 40px;            /* margen lateral elegante */
   display:flex;
-  justify-content:space-between;
+  justify-content:flex-end;  /* ← TODO a la derecha */
   align-items:center;
   box-sizing:border-box;
   font-size:12px;
@@ -59,16 +58,19 @@ header{
   color:inherit;
 }
 
-.nav a:hover{ opacity:.6; }
+.nav a:hover{
+  opacity:.6;
+}
 
-#menu-toggle{ display:none; }
+#menu-toggle{
+  display:none;
+}
 
 .menu-icon{
   display:none;
   font-size:18px;
   cursor:pointer;
 }
-
 /* ================= CONTENIDO ================= */
 
 main{
